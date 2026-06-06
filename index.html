@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lumière Hair Salonのファーストビュー制作データです。">
+  <title>Lumière Hair Salon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header js-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo logo" href="#" aria-label="Lumière Hair Salon ホームへ戻る">
+        <span class="logo__main">Lumière</span>
+        <span class="logo__sub">Hair Salon</span>
+      </a>
+
+      <button class="menu-button js-menu-button" type="button" aria-label="メニューを開閉する" aria-controls="global-nav" aria-expanded="false">
+        <span class="menu-button__line"></span>
+        <span class="menu-button__line"></span>
+        <span class="menu-button__line"></span>
+      </button>
+
+      <nav class="global-nav js-global-nav" id="global-nav" aria-label="グローバルナビゲーション">
+        <ul class="global-nav__list">
+          <li class="global-nav__item"><a class="global-nav__link" href="#services">Services</a></li>
+          <li class="global-nav__item"><a class="global-nav__link" href="#stylists">Stylists</a></li>
+          <li class="global-nav__item"><a class="global-nav__link" href="#about">About Us</a></li>
+          <li class="global-nav__item"><a class="global-nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__image-wrap">
+        <img class="hero__image" src="./assets/images/topimage.png" alt="ナチュラルな美容室でスタイリストが髪を整えている様子">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__label">Lumière Hair Salon</p>
+          <h1 class="hero__title">
+            <span>あなたらしさを引き出す</span>
+            <span>上質なヘアデザインを。</span>
+          </h1>
+          <p class="hero__text">
+            髪を整えるだけでなく、<br>
+            心までリラックスできる時間を。<br><br>
+            Lumière Hair Salonでは、<br>
+            丁寧なカウンセリングと確かな技術で、<br>
+            お客様一人ひとりに寄り添った<br>
+            スタイルをご提案します。
+          </p>
+          <a class="button hero__button" href="#contact">ご予約はこちら</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section__inner">
+        <div class="section-heading">
+          <span class="section-heading__label">Services</span>
+          <h2 class="section-heading__title">Our Services</h2>
+          <p class="section-heading__text">髪のお悩みやライフスタイルに合わせて、あなたらしい美しさを引き出します。</p>
+        </div>
+
+        <div class="services__list">
+          <article class="service-card">
+            <span class="service-card__number" aria-hidden="true">1</span>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Haircut &amp; Styling</h3>
+              <p class="service-card__text">あなたの魅力を最大限に引き出します。大人の品格を求める方からファミリーまで、さまざまな年齢層のお客様に対応。幅広いフィードバックを取り入れた施術で、自分らしいスタイルを叶えます。</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-card__number" aria-hidden="true">2</span>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Color Services</h3>
+              <p class="service-card__text">トレンドと個性を融合したカラーリングを得意としています。イルミナカラー・アディクシーカラー・アドミオカラー【ロングヘア・白髪染めは追加料金がかかります】</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-card__number" aria-hidden="true">3</span>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Hair Treatments</h3>
+              <p class="service-card__text">乾燥、パサつき、広がりが気になる方にオススメ◎ 5stepトリートメントで表面保護と油分のバランスを整え柔らかさとしなやかさをキープ。</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-card__number" aria-hidden="true">4</span>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Special Occasions</h3>
+              <p class="service-card__text">アットホームな雰囲気で人目を気にせずリラックスしてお過ごしいただけます◎ 朝の巻いてたカールが取れた時やセットした髪が崩れて来た時などの手直しもいたします♪ 着物から洋装に着替えて髪形も一緒にヘアチェンジなどのメニューもご用意！お気軽にご来店下さい♪</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stylists section section--beige" id="stylists">
+      <div class="section__inner">
+        <div class="section-heading">
+          <span class="section-heading__label">Stylists</span>
+          <h2 class="section-heading__title">Our Stylists</h2>
+          <p class="section-heading__text">経験豊富なスタイリストが、一人ひとりの魅力を引き出します。</p>
+        </div>
+
+        <div class="stylists__list">
+          <article class="stylist-card">
+            <div class="stylist-card__image-wrap">
+              <img class="stylist-card__image" src="./assets/images/stylist-01.jpg" alt="スタイリスト Aya Sato">
+            </div>
+            <h3 class="stylist-card__name">Aya Sato</h3>
+            <p class="stylist-card__position">Top Stylist</p>
+            <p class="stylist-card__text">高度なカラー技術と繊細なカッティングに自信があります。スタイリストになって10年以上の経験がありますので、経験を活かしてお客様ひとりひとりに合うスタイリングを提案します。</p>
+          </article>
+
+          <article class="stylist-card">
+            <div class="stylist-card__image-wrap">
+              <img class="stylist-card__image" src="./assets/images/stylist-02.jpg" alt="スタイリスト Mika Tanaka">
+            </div>
+            <h3 class="stylist-card__name">Mika Tanaka</h3>
+            <p class="stylist-card__position">Color Specialist</p>
+            <p class="stylist-card__text">トレンドと個性を融合したカラーリングが得意です。髪に優しいカラー剤を使用しています。また、特別な瞬間を彩るエレガントなアップスタイルと印象的なヘアアレンジを得意としています。</p>
+          </article>
+
+          <article class="stylist-card">
+            <div class="stylist-card__image-wrap">
+              <img class="stylist-card__image" src="./assets/images/stylist-03.jpg" alt="スタイリスト Yui Nakamura">
+            </div>
+            <h3 class="stylist-card__name">Yui Nakamura</h3>
+            <p class="stylist-card__position">Hair Designer</p>
+            <p class="stylist-card__text">必ず満足して頂けれるようカウンセリングを大事にしてます。髪を通じてお客様の個性を活かした似合うヘアスタイルを提案させて頂いてます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="about section" id="about">
+      <div class="section__inner">
+        <div class="section-heading section-heading--about">
+          <span class="section-heading__label">About</span>
+          <h2 class="section-heading__title">About Us</h2>
+        </div>
+
+        <div class="about__content">
+          <p>髪を整えるだけでなく、<br>心までリラックスできる時間を。</p>
+          <p>Lumière Hair Salonでは、<br>丁寧なカウンセリングと確かな技術で、<br>お客様一人ひとりに寄り添った<br>スタイルをご提案しています。</p>
+          <p>髪質やライフスタイルに合わせた<br>再現性の高いデザインを大切にし、<br>毎日が少し楽しくなるような<br>ヘアスタイルをお届けします。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing section" id="pricing">
+      <div class="section__inner">
+        <div class="section-heading section-heading--light">
+          <span class="section-heading__label">Menu</span>
+          <h2 class="section-heading__title">Pricing</h2>
+        </div>
+
+        <div class="pricing__card">
+          <dl class="pricing__list">
+            <div class="pricing__item">
+              <dt class="pricing__menu">Women&apos;s Cut</dt>
+              <dd class="pricing__price">¥5,500</dd>
+            </div>
+            <div class="pricing__item">
+              <dt class="pricing__menu">Men&apos;s Cut</dt>
+              <dd class="pricing__price">¥4,500</dd>
+            </div>
+            <div class="pricing__item">
+              <dt class="pricing__menu">Cut &amp; Color</dt>
+              <dd class="pricing__price">¥11,000〜</dd>
+            </div>
+            <div class="pricing__item">
+              <dt class="pricing__menu">Color Only</dt>
+              <dd class="pricing__price">¥7,700〜</dd>
+            </div>
+            <div class="pricing__item">
+              <dt class="pricing__menu">Perm</dt>
+              <dd class="pricing__price">¥9,900〜</dd>
+            </div>
+            <div class="pricing__item">
+              <dt class="pricing__menu">Hair Treatment</dt>
+              <dd class="pricing__price">¥4,400〜</dd>
+            </div>
+            <div class="pricing__item">
+              <dt class="pricing__menu">Head Spa</dt>
+              <dd class="pricing__price">¥3,300〜</dd>
+            </div>
+            <div class="pricing__item">
+              <dt class="pricing__menu">Hair Set</dt>
+              <dd class="pricing__price">¥5,500〜</dd>
+            </div>
+          </dl>
+        </div>
+
+        <p class="pricing__note">※料金は髪の長さや施術内容によって変動する場合があります。<br>まずはお気軽にご相談ください。</p>
+      </div>
+    </section>
+
+
+    <section class="studio section" id="studio">
+      <div class="section__inner">
+        <div class="section-heading">
+          <span class="section-heading__label">Studio</span>
+          <h2 class="section-heading__title">Our Studio</h2>
+          <p class="section-heading__text">スタイルと癒しが融合した大人の隠れ家</p>
+        </div>
+
+        <div class="studio__grid">
+          <figure class="studio__item">
+            <img class="studio__image" src="./assets/images/studio-01.jpg" alt="ナチュラルな美容室のセット面と椅子が並ぶ店内">
+          </figure>
+          <figure class="studio__item">
+            <img class="studio__image" src="./assets/images/studio-02.jpg" alt="入口から店奥まで見渡せる明るい美容室の内観">
+          </figure>
+          <figure class="studio__item">
+            <img class="studio__image" src="./assets/images/studio-03.jpg" alt="Lumière Hair Salonのナチュラルな外観">
+          </figure>
+          <figure class="studio__item">
+            <img class="studio__image" src="./assets/images/studio-04.jpg" alt="ヘアケア商品が並ぶ木製の棚">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials">
+      <div class="section__inner">
+        <div class="section-heading">
+          <span class="section-heading__label">Voice</span>
+          <h2 class="section-heading__title">Testimonials</h2>
+          <p class="section-heading__text">お客様からいただいた嬉しいお声をご紹介します。</p>
+        </div>
+
+        <div class="testimonials__list">
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5つ星評価">★★★★★</div>
+            <p class="testimonial-card__text">いつもカラーやカットなど丁寧に相談にのってくれてありがとうございます！！いつもありがとうございます。また、お願いします。</p>
+            <p class="testimonial-card__name">50代 女性</p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5つ星評価">★★★★★</div>
+            <p class="testimonial-card__text">初めてのインナーカラーでお世話になりました！口コミの評価が良かったのでこちらに決めました！とてもオシャレにして頂き感謝です✨️ カラーも提案して下さり満足のいく仕上がりで今後の変化も楽しみです！また次回もお世話になりたいなと思います！ありがとうございました！</p>
+            <p class="testimonial-card__name">30代 女性</p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5つ星評価">★★★★★</div>
+            <p class="testimonial-card__text">リタッチとカットをお願いしました。優しく丁寧に、気になっていた根元の白髪をしっかりと染めていただいて満足です。最後には希望していたヘアセットもバッチリでありがとうございました。携帯の充電器をお借りした際にも、親切に対応していただきました。</p>
+            <p class="testimonial-card__name">50代 男性</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="contact section" id="contact">
+      <div class="section__inner">
+        <div class="section-heading">
+          <span class="section-heading__label">Contact</span>
+          <h2 class="section-heading__title">Contact</h2>
+          <p class="section-heading__text">ご予約・ご相談はこちらからお気軽にお問い合わせください。</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="contact-form__field">
+            <label class="contact-form__label" for="name">名前</label>
+            <input class="contact-form__input" type="text" id="name" name="name" autocomplete="name">
+          </div>
+
+          <div class="contact-form__field">
+            <label class="contact-form__label" for="email">メール</label>
+            <input class="contact-form__input" type="email" id="email" name="email" autocomplete="email">
+          </div>
+
+          <div class="contact-form__field">
+            <label class="contact-form__label" for="tel">電話番号</label>
+            <input class="contact-form__input" type="tel" id="tel" name="tel" autocomplete="tel">
+          </div>
+
+          <div class="contact-form__field">
+            <label class="contact-form__label" for="service">サービス選択</label>
+            <select class="contact-form__select" id="service" name="service">
+              <option value="">サービスを選択してください</option>
+              <option value="cut">Haircut &amp; Styling</option>
+              <option value="color">Color Services</option>
+              <option value="treatment">Hair Treatments</option>
+              <option value="occasion">Special Occasions</option>
+            </select>
+          </div>
+
+          <div class="contact-form__field">
+            <label class="contact-form__label" for="message">メッセージ</label>
+            <textarea class="contact-form__textarea" id="message" name="message" placeholder="ご希望日時や髪のお悩みなどをご記入ください。"></textarea>
+          </div>
+
+          <button class="contact-form__button" type="submit">送信する</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__logo">Lumière Hair Salon</p>
+      <address class="site-footer__address">
+        〒150-0001 東京都渋谷区神宮前1-2-3 Lumière Building 2F
+      </address>
+      <p class="site-footer__text">Phone: 03-1234-5678</p>
+      <p class="site-footer__text">Hours: AM10:00-PM8:00</p>
+      <p class="site-footer__copy">&copy; 2026 Lumière Hair Salon. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
